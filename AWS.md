@@ -1,6 +1,6 @@
 # AWS
 
-## General information on using AWS
+## General information on using AWS CLI in Linux
 
 ### API & CLI Pre-requisites
 
